@@ -3,7 +3,7 @@
 🕮 Computer Science Bsc. @ PUC-Rio <br>
 🌱 I'm currently learning .NET, Angular and AWS full stack development. <br>
 🔭 I’m currently working on BTG Pactual as a Software Developer on the IT Finance branch.
-
+😄 My developer hobbies besides work are cryptocurrency and blockchain technologies, emulator and low level development and machine learning related fields.  
 ##
 
 <!--
