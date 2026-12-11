@@ -2,7 +2,7 @@
 
 🕮 Computer Science Bsc. @ PUC-Rio <br>
 🌱 I'm currently learning .NET, Angular and AWS full stack development. <br>
-🔭 I’m currently working on BTG Pactual as a Software Developer on the IT Finance branch.
+🔭 I’m currently working on BTG Pactual as a Software Developer on the IT Finance branch. <br>
 😄 My developer hobbies besides work are cryptocurrency and blockchain technologies, emulator and low level development and machine learning related fields.  
 ##
 
@@ -20,12 +20,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-<div>
-  <a href="https://github.com/arthurprioli">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=arthurprioli&show_icons=true&theme=dark" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arthurprioli&layout=compact&theme=dark" />
-</div>
 
 <div style="display: inline-block"><br>
   <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" />
