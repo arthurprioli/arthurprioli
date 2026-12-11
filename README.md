@@ -1,8 +1,8 @@
 ### Hello there! I'm Arthur Menezes 👋
 
 🕮 Computer Science Bsc. @ PUC-Rio <br>
-🌱 I'm currently learning geographical algorithms, the Julia programming language and optimization. <br>
-🔭 I’m currently working on PSR-Inc as a Junior Analyst, working on the development of Hera - Hydropower Plant Planning Software.
+🌱 I'm currently learning .NET, Angular and AWS full stack development. <br>
+🔭 I’m currently working on BTG Pactual as a Software Developer on the IT Finance branch.
 
 ##
 
@@ -28,10 +28,10 @@ Here are some ideas to get you started:
 </div>
 
 <div style="display: inline-block"><br>
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
+  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" />
+  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" />
   <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+
   <img align="right" width="300" height="150" src="https://media.tenor.com/NYuGzhdqJfkAAAAd/star-wars-baby-yoda.gif" />
 </div>
   
